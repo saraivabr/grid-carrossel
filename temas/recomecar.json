@@ -1,0 +1,122 @@
+{
+  "name": "Recomeçar é Coragem",
+  "slug": "recomecar",
+  "accent_color": [255, 215, 0],
+  "brand": "Saraiva.AI",
+
+  "gemini_prompt": "Create ONE SINGLE CONTINUOUS cinematic photograph. Aspect ratio MUST be 9:4 (width = 2.25x height). Example: 1800x800 pixels.\n\nABSOLUTELY NO panels, NO borders, NO dividers, NO visible seams, NO vertical lines separating sections. This is ONE photograph of ONE continuous landscape — like a single wide camera shot panning across a dramatic scene.\n\nTHE SCENE: One massive continuous landscape. On the far left: dark stormy sky with rain and lightning over rocky terrain. The weather GRADUALLY transitions — the storm fades, clouds break open, and by the far right the sky is a glorious golden sunrise. The ground is one continuous rocky/dusty path that transitions from dark wet rocks (left) to a warm golden sunlit road (right). ONE sky, ONE ground, ONE continuous atmosphere with NO breaks.\n\nTHREE INSTANCES OF THE SAME MAN (from reference photos) placed naturally along this landscape:\n\nFAR LEFT AREA: The man in WHITE T-SHIRT, kneeling on the wet rocky ground, head bowed in the rain. A single golden ray breaks through the storm clouds above him.\n\nCENTER AREA: The man in BLACK TURTLENECK, standing with arms wide open, face turned up toward the breaking clouds. He stands right where the storm meets the golden light.\n\nFAR RIGHT AREA: The man in BLACK T-SHIRT, walking forward confidently on the sunlit golden path toward the sunrise horizon. Relaxed, purposeful.\n\nTEXT integrated naturally into the scene (NO text boxes, text appears as luminous golden light):\n- Left area: \"NÃO IMPORTA EM QUAL CAPÍTULO VOCÊ ESTÁ.\" (white + gold #FFD700)\n- Center area: \"O PONTO FINAL SÓ QUEM COLOCA É DEUS.\" (gold #FFD700 + white)\n- Right area: \"RECOMEÇAR NÃO É DERROTA. É CORAGEM.\" (white + gold #FFD700) and small \"Saraiva.AI\"\n\nCRITICAL RULES:\n- 9:4 aspect ratio (NOT 3:1, NOT 16:9). The image must be TALL.\n- ONE continuous scene — absolutely NO visible divisions or borders\n- FULL BODY figures visible (head to feet/knees)\n- Gradual dark-to-light transition across the entire width\n- Gold #FFD700 as accent color\n- Cinematic quality with volumetric god rays and dramatic lighting\n- Same face from reference photos on all 3 figures\n- Text well centered in each third of the image with big margins from edges",
+
+  "posts": {
+    "post3": {
+      "slides": [
+        {
+          "blocks": [
+            {"type": "tag", "text": "REFLEXÃO"},
+            {"type": "heading", "text": "QUANTAS VEZES\nVOCÊ SENTIU QUE\nESTAVA NO FIM?", "size": "big"},
+            {"type": "line", "margin": 50},
+            {"type": "body", "text": "Aquele momento em que\ntudo parece perdido.\n\nO emprego acabou.\nO relacionamento quebrou.\nA saúde falhou.\nO dinheiro sumiu.", "muted": true},
+            {"type": "heading", "text": "Você olhou pro céu\ne perguntou: POR QUÊ?", "size": "med", "accent": true}
+          ]
+        },
+        {
+          "blocks": [
+            {"type": "tag", "text": "A MENTIRA"},
+            {"type": "heading", "text": "O MUNDO DIZ:", "size": "med", "margin": 30},
+            {"type": "heading", "text": "\"RECOMEÇAR\nÉ FRACASSO.\"", "size": "huge", "margin": 60},
+            {"type": "line", "width": 400, "margin": 60},
+            {"type": "body", "text": "Que voltar pra estaca zero\né prova de que você falhou.", "muted": true},
+            {"type": "body", "text": "Que quem é bom\nacerta de primeira.", "muted": true, "margin": 60},
+            {"type": "heading", "text": "MAS DEUS\nDIZ O CONTRÁRIO.", "size": "big", "accent": true}
+          ]
+        },
+        {
+          "blocks": [
+            {"type": "tag", "text": "NOÉ"},
+            {"type": "heading", "text": "O MUNDO INTEIRO\nFOI DESTRUÍDO.", "size": "big"},
+            {"type": "line", "margin": 50},
+            {"type": "body", "text": "Tudo que ele conhecia\ndesapareceu debaixo\nda água.", "muted": true},
+            {"type": "body", "text": "E Deus disse:", "muted": true, "margin": 30},
+            {"type": "verse", "text": "\"Estabeleço a minha aliança convosco: nunca mais será toda carne destruída.\"", "ref": "— Gênesis 9:11"},
+            {"type": "heading", "text": "NOÉ RECOMEÇOU\nDO ZERO ABSOLUTO.", "size": "med", "accent": true}
+          ]
+        },
+        {
+          "blocks": [
+            {"type": "tag", "text": "RUTE"},
+            {"type": "heading", "text": "VIÚVA.\nESTRANGEIRA.\nSEM NADA.", "size": "big"},
+            {"type": "line", "margin": 50},
+            {"type": "body", "text": "Perdeu o marido.\nSaiu da sua terra.\nFoi colher restos\nno campo dos outros.", "muted": true},
+            {"type": "verse", "text": "\"Onde quer que fores, irei eu; o teu povo é o meu povo, o teu Deus é o meu Deus.\"", "ref": "— Rute 1:16"},
+            {"type": "heading", "text": "RUTE ENTROU\nNA LINHAGEM DE CRISTO.", "size": "med", "accent": true}
+          ]
+        }
+      ]
+    },
+    "post2": {
+      "slides": [
+        {
+          "blocks": [
+            {"type": "tag", "text": "MOISÉS"},
+            {"type": "heading", "text": "FUGITIVO.\nASSASSINO.\n80 ANOS.", "size": "big"},
+            {"type": "line", "margin": 50},
+            {"type": "body", "text": "Matou um homem.\nFugiu pro deserto.\nPastoreou ovelhas\npor 40 anos.", "muted": true},
+            {"type": "body", "text": "Deus poderia ter\nescolhido qualquer um.", "muted": true, "margin": 30},
+            {"type": "verse", "text": "\"Vai, pois agora, e eu serei com a tua boca e te ensinarei o que hás de falar.\"", "ref": "— Êxodo 4:12"},
+            {"type": "heading", "text": "MOISÉS LIBERTOU\nUM POVO INTEIRO.", "size": "med", "accent": true}
+          ]
+        },
+        {
+          "blocks": [
+            {"type": "tag", "text": "PEDRO"},
+            {"type": "heading", "text": "NEGOU JESUS.\n3 VEZES.", "size": "big"},
+            {"type": "line", "margin": 50},
+            {"type": "body", "text": "No momento mais crítico,\nPedro olhou nos olhos\nde Jesus e disse:\n\"Não conheço esse homem.\"", "muted": true},
+            {"type": "body", "text": "E chorou amargamente.", "muted": true, "margin": 30},
+            {"type": "verse", "text": "\"Apascenta as minhas ovelhas.\"", "ref": "— João 21:17"},
+            {"type": "heading", "text": "PEDRO FUNDOU\nA IGREJA.", "size": "med", "accent": true}
+          ]
+        },
+        {
+          "blocks": [
+            {"type": "tag", "text": "O PADRÃO", "margin": 60},
+            {"type": "heading", "text": "4 HOMENS.\n4 FRACASSOS.\n4 RECOMEÇOS.", "size": "big", "margin": 60},
+            {"type": "line", "width": 500, "margin": 60},
+            {"type": "heading", "text": "O QUE ELES\nTINHAM EM\nCOMUM?", "size": "huge", "accent": true, "margin": 60},
+            {"type": "body", "text": "A coragem de confiar\nque o novo de Deus\nseria maior que o passado."}
+          ]
+        }
+      ]
+    },
+    "post1": {
+      "slides": [
+        {
+          "blocks": [
+            {"type": "tag", "text": "A VERDADE", "margin": 60},
+            {"type": "heading", "text": "RECOMEÇAR", "size": "huge", "margin": 20},
+            {"type": "heading", "text": "NÃO É\nDERROTA.", "size": "huge", "accent": true, "margin": 80},
+            {"type": "line", "width": 600, "margin": 80},
+            {"type": "heading", "text": "É A PROVA DE QUE\nDEUS AINDA NÃO\nTERMINOU COM VOCÊ.", "size": "med"}
+          ]
+        },
+        {
+          "blocks": [
+            {"type": "tag", "text": "PRA VOCÊ"},
+            {"type": "heading", "text": "SE HOJE VOCÊ\nPRECISA RECOMEÇAR:", "size": "big"},
+            {"type": "line", "margin": 50},
+            {"type": "body", "text": "Não se sinta fraco.", "muted": true, "margin": 20},
+            {"type": "heading", "text": "SINTA-SE\nCORAJOSO.", "size": "big", "accent": true, "margin": 50},
+            {"type": "verse", "text": "\"Porque eu bem sei os pensamentos que penso de vós, diz o Senhor; pensamentos de paz e não de mal, para vos dar o fim que esperais.\"", "ref": "— Jeremias 29:11"}
+          ]
+        },
+        {
+          "blocks": [
+            {"type": "heading", "text": "DEUS AINDA\nESTÁ\nESCREVENDO", "size": "huge", "margin": 20},
+            {"type": "heading", "text": "A SUA\nHISTÓRIA.", "size": "huge", "accent": true, "margin": 80},
+            {"type": "line", "width": 500, "margin": 60},
+            {"type": "small", "text": "Salve. Compartilhe.\nAlguém precisa ouvir isso hoje.", "muted": true}
+          ]
+        }
+      ]
+    }
+  }
+}
